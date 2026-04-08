@@ -1,0 +1,19 @@
+[package]
+name = "context-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+tree-sitter.workspace = true
+tree-sitter-rust.workspace = true
+tree-sitter-python.workspace = true
+tree-sitter-c.workspace = true
+ignore.workspace = true
+walkdir.workspace = true
+git-intake = { path = "../git-intake" }
+
+[dev-dependencies]
+tempfile.workspace = true

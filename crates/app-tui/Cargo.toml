@@ -1,0 +1,19 @@
+[package]
+name = "app-tui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+ratatui.workspace = true
+crossterm.workspace = true
+time.workspace = true
+review-core = { path = "../review-core" }
+git-intake = { path = "../git-intake" }
+context-engine = { path = "../context-engine" }
+adapters = { path = "../adapters" }
+artifact-store = { path = "../artifact-store" }

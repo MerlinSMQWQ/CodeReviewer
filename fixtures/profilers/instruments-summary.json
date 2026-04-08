@@ -1,0 +1,1 @@
+{"backend":"Instruments","hotspots":[{"symbol":"do_work","self_time_ms":12.5,"total_time_ms":42.0,"file":"src/lib.rs","note":"hot path"}],"notes":["fixture"]}

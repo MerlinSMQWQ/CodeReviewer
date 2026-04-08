@@ -1,0 +1,8 @@
+diff --git a/src/a.rs b/src/a.rs
+index abcdef0..1234567 100644
+--- a/src/a.rs
++++ b/src/a.rs
+@@ -10,2 +10,3 @@
+- old
++ new
+  keep
